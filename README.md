@@ -2,8 +2,6 @@
 
 **Machine learning: used car and bike pricing for Pakistan**
 
-**Live:** https://driveworth.twinstackstudio.com
-
 Used-car pricing for Pakistan, from a 1989 Mehran to this year's Fronx. DriveWorth prices a car from its condition, history and papers, points out where the story does not add up, and tells you what to say when you sit down to agree a price.
 
 ![DriveWorth home page with the headline "Know the real price of any car in Pakistan" beside a live price board showing a Toyota Corolla Altis valued by model year.](./assets/driveworth-home.png)
@@ -52,6 +50,6 @@ Python · scikit-learn · pandas · Gradient Boosting · LLM chat assistant · W
 
 ## Source code
 
-The source code is private. This repository shows what the project does and what it found. I'm happy to walk through the code and design in an interview.
+The code lives in a private repository. If you are hiring and want to see it, email me and I will walk you through the code on a call.
 
 © 2026 Wasil Nadeem. All rights reserved.
