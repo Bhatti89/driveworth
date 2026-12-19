@@ -1,0 +1,85 @@
+{
+  "_comment": [
+    "What eight real PakWheels CarSure reports actually print, typed in by hand from the",
+    "sheets themselves. test_report_exact.py checks that the parser returns exactly these",
+    "values and nothing approximate.",
+    "",
+    "The PDFs are about 5 MB each, so they are not committed. Put them in your Downloads",
+    "folder (or set CARSURE_REPORTS to wherever they live) and the test will find them;",
+    "without them it skips rather than fails."
+  ],
+  "reports": {
+    "alto.pdf": {
+      "title": "Suzuki Alto 2007",
+      "mileage": 102130, "color": "Grey", "city": "Karachi", "registered_in": "Sindh",
+      "engine_cc": 1000, "transmission": "Manual", "cng_fitted": "Yes",
+      "reported_rating": 4.2,
+      "sections": {"engine_pct": 73, "brakes_pct": 79, "suspension_pct": 91, "interior_pct": 83,
+                   "ac_pct": 31, "electrical_pct": 99, "exterior_pct": 14, "tyres_pct": 75},
+      "sheet_says": {"Color": "Nardo Gray pearl", "Fuel Type": "CNG"}
+    },
+    "baleno.pdf": {
+      "title": "Suzuki Baleno 2001",
+      "mileage": 266399, "color": "Gold", "city": "Islamabad", "registered_in": "Islamabad",
+      "engine_cc": 1300, "transmission": "Manual",
+      "reported_rating": 2.4,
+      "sections": {"engine_pct": 90, "brakes_pct": 95, "suspension_pct": 92, "interior_pct": 58,
+                   "ac_pct": 84, "electrical_pct": 96, "exterior_pct": 6, "tyres_pct": 100},
+      "sheet_says": {"Color": "Golden"}
+    },
+    "city.pdf": {
+      "title": "Honda City 2016",
+      "mileage": 187126, "color": "White", "city": "Lahore", "registered_in": "Islamabad",
+      "engine_cc": 1300, "transmission": "Manual",
+      "reported_rating": 7.4,
+      "sections": {"engine_pct": 97, "brakes_pct": 100, "suspension_pct": 87, "interior_pct": 89,
+                   "ac_pct": 100, "electrical_pct": 99, "exterior_pct": 39, "tyres_pct": 76},
+      "sheet_says": {"Color": "Taffeta White"}
+    },
+    "civic.pdf": {
+      "title": "Honda Civic 2001",
+      "mileage": 271401, "color": "Gold", "city": "Lahore", "registered_in": "Karachi",
+      "engine_cc": 1500, "transmission": "Manual",
+      "reported_rating": 4.0,
+      "sections": {"engine_pct": 90, "brakes_pct": 74, "suspension_pct": 80, "interior_pct": 79,
+                   "ac_pct": 100, "electrical_pct": 96, "exterior_pct": 10, "tyres_pct": 38},
+      "sheet_says": {"Color": "Golden", "note": "OCR reads none of 90/74/80 and turns 79% into 790/6"}
+    },
+    "grande.pdf": {
+      "title": "Toyota Corolla 2019",
+      "mileage": 54982, "color": "Silver", "city": "Karachi", "registered_in": "Karachi",
+      "engine_cc": 1600, "transmission": "Automatic",
+      "reported_rating": 8.3,
+      "sections": {"engine_pct": 98, "brakes_pct": 100, "suspension_pct": 84, "interior_pct": 92,
+                   "ac_pct": 100, "electrical_pct": 100, "exterior_pct": 62, "tyres_pct": 81},
+      "sheet_says": {"Color": "Silver Metallic"}
+    },
+    "swift.pdf": {
+      "title": "Suzuki Swift 2016",
+      "mileage": 77798, "color": "Silver", "city": "Karachi", "registered_in": "Karachi",
+      "engine_cc": 1300, "transmission": "Automatic",
+      "reported_rating": 7.1,
+      "sections": {"engine_pct": 96, "brakes_pct": 100, "suspension_pct": 82, "interior_pct": 95,
+                   "ac_pct": 100, "electrical_pct": 85, "exterior_pct": 35, "tyres_pct": 16},
+      "sheet_says": {"Color": "Silky Silver"}
+    },
+    "inspection.pdf": {
+      "title": "Honda City 2019",
+      "mileage": 64479, "color": "White", "city": "Karachi", "registered_in": "Karachi",
+      "engine_cc": 1300, "transmission": "Automatic",
+      "reported_rating": 8.4,
+      "sections": {"engine_pct": 99, "brakes_pct": 100, "suspension_pct": 96, "interior_pct": 86,
+                   "ac_pct": 100, "electrical_pct": 100, "exterior_pct": 55, "tyres_pct": 32},
+      "sheet_says": {"Color": "Taffeta White"}
+    },
+    "Car Inspection Report - Used Toyota Yaris ATIV X CVT 1.5 2021.pdf": {
+      "title": "Toyota Yaris 2021",
+      "mileage": 44904, "color": "Black", "city": "Karachi", "registered_in": "Sindh",
+      "engine_cc": 1500, "transmission": "Automatic",
+      "reported_rating": 7.8,
+      "sections": {"engine_pct": 100, "brakes_pct": 84, "suspension_pct": 95, "interior_pct": 92,
+                   "ac_pct": 84, "electrical_pct": 100, "exterior_pct": 36, "tyres_pct": 66},
+      "sheet_says": {"Color": "Attitude Black", "note": "this one has a text layer, not a scan"}
+    }
+  }
+}
