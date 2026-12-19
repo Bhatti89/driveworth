@@ -1,0 +1,240 @@
+{
+ "cars": {
+  "model_name": "Gradient Boosting",
+  "trained_at": "2026-09-25",
+  "metrics": {
+   "cv": {
+    "name": "Gradient Boosting",
+    "r2": 0.9974,
+    "r2_std": 0.0002,
+    "mae": 143973,
+    "mape": 3.28,
+    "accuracy": 96.72
+   },
+   "holdout": {
+    "r2": 0.9973,
+    "mae": 143431,
+    "mape": 3.25,
+    "within_5": 78.1,
+    "within_10": 98.3,
+    "within_15": 99.8,
+    "n": 22500,
+    "accuracy": 96.75
+   },
+   "range_coverage": 80.0
+  },
+  "comparison": [
+   {
+    "name": "Ridge Regression",
+    "r2": 0.9625,
+    "r2_std": 0.005,
+    "mae": 285284,
+    "mape": 4.3,
+    "accuracy": 95.7
+   },
+   {
+    "name": "Random Forest",
+    "r2": 0.9908,
+    "r2_std": 0.001,
+    "mae": 289290,
+    "mape": 7.2,
+    "accuracy": 92.8
+   },
+   {
+    "name": "Gradient Boosting",
+    "r2": 0.9974,
+    "r2_std": 0.0002,
+    "mae": 143973,
+    "mape": 3.28,
+    "accuracy": 96.72
+   }
+  ],
+  "importance": [
+   {
+    "feature": "log_ref_price",
+    "importance": 1.51422
+   },
+   {
+    "feature": "exterior_pct",
+    "importance": 0.14731
+   },
+   {
+    "feature": "make",
+    "importance": 0.13434
+   },
+   {
+    "feature": "mileage",
+    "importance": 0.1232
+   },
+   {
+    "feature": "engine_pct",
+    "importance": 0.07325
+   },
+   {
+    "feature": "age",
+    "importance": 0.06158
+   },
+   {
+    "feature": "paint_status",
+    "importance": 0.0356
+   },
+   {
+    "feature": "accident_points",
+    "importance": 0.03206
+   },
+   {
+    "feature": "suspension_pct",
+    "importance": 0.02941
+   },
+   {
+    "feature": "retention_class",
+    "importance": 0.02402
+   },
+   {
+    "feature": "interior_pct",
+    "importance": 0.019
+   },
+   {
+    "feature": "engine_blow",
+    "importance": 0.01485
+   },
+   {
+    "feature": "city",
+    "importance": 0.011
+   },
+   {
+    "feature": "engine_overhauled",
+    "importance": 0.01073
+   },
+   {
+    "feature": "ac_pct",
+    "importance": 0.01024
+   },
+   {
+    "feature": "service_history",
+    "importance": 0.00969
+   },
+   {
+    "feature": "owners",
+    "importance": 0.00909
+   },
+   {
+    "feature": "rust",
+    "importance": 0.00856
+   },
+   {
+    "feature": "documents",
+    "importance": 0.00661
+   },
+   {
+    "feature": "color",
+    "importance": 0.00651
+   },
+   {
+    "feature": "flood_damage",
+    "importance": 0.00617
+   },
+   {
+    "feature": "tyres_pct",
+    "importance": 0.00593
+   },
+   {
+    "feature": "usage_type",
+    "importance": 0.00559
+   },
+   {
+    "feature": "brakes_pct",
+    "importance": 0.00508
+   },
+   {
+    "feature": "gearbox_slipping",
+    "importance": 0.00442
+   },
+   {
+    "feature": "registered_in",
+    "importance": 0.0039
+   },
+   {
+    "feature": "electrical_pct",
+    "importance": 0.00358
+   },
+   {
+    "feature": "modified",
+    "importance": 0.00192
+   },
+   {
+    "feature": "assembly",
+    "importance": 0.0012
+   },
+   {
+    "feature": "transmission",
+    "importance": 0.00105
+   },
+   {
+    "feature": "computer_errors",
+    "importance": 0.00086
+   },
+   {
+    "feature": "cng_fitted",
+    "importance": 0.00062
+   },
+   {
+    "feature": "keys",
+    "importance": 0.00037
+   },
+   {
+    "feature": "token_tax",
+    "importance": 0.00031
+   },
+   {
+    "feature": "warranty",
+    "importance": 0.00019
+   },
+   {
+    "feature": "model",
+    "importance": 0.00011
+   },
+   {
+    "feature": "body_type",
+    "importance": 7e-05
+   },
+   {
+    "feature": "engine_cc",
+    "importance": 4e-05
+   },
+   {
+    "feature": "fuel_type",
+    "importance": 1e-05
+   },
+   {
+    "feature": "variant",
+    "importance": 0.0
+   }
+  ],
+  "dataset": {
+   "listings": 150000,
+   "makes": 41,
+   "models": 798,
+   "variants": 3256,
+   "cities": 106,
+   "median_price": 2580000,
+   "avg_mileage": 155676,
+   "year_min": 1945,
+   "year_max": 2026
+  }
+ },
+ "bikes": {
+  "model_name": "Gradient Boosting",
+  "trained_at": "2026-09-29 17:12",
+  "listings": 150000,
+  "holdout": {
+   "n": 22500,
+   "mape": 2.62,
+   "accuracy": 97.38,
+   "within_10": 99.5,
+   "mae": 9845,
+   "r2": 0.9988
+  },
+  "range_coverage": 79.7
+ }
+}
